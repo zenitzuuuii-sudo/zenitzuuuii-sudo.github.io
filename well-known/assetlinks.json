@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.zenitzuuuii_sudo.twa",
-        "sha256_cert_fingerprints": ["2E:D6:20:54:E0:1A:2D:CA:5C:6C:F2:C0:76:4F:72:46:39:7C:D3:03:D6:17:4B:AD:69:CA:93:DD:1F:19:21:DB"]
-      }
-    }]
